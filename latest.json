@@ -1,16 +1,16 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "prerelease": true,
   "notes": [
-    "Add a Documents view to find PDF manuals and open them in the default Windows reader.",
-    "Improve first-run setup: require a library and make Community optional for organization.",
-    "Add import category corrections and inline shared subcategory creation.",
-    "Add release notes access and new default pinned views."
+    "Use collapsible sidebar sections and rename pinned views.",
+    "Check disk space and cancel imports with built-in 7z support.",
+    "Keep add-on details and groups when reorganizing uniquely named folders within the same library.",
+    "See warnings for missing folders, duplicate names and unreadable packages."
   ],
-  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.6",
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.7",
   "download": {
-    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.6/MSFSAddonDispatch.exe",
-    "sha256": "418f84e42bf89afe4accd54095dc1cbb4cfe52d8a43dc6f707a748ae0f6ddcc4",
-    "size": 226166483
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.7/MSFSAddonDispatch.exe",
+    "sha256": "50fdd7d57de9681efb43a105de3606dc4cde8567ef1088acb03d4c384f59e2e3",
+    "size": 233253447
   }
 }
