@@ -1,16 +1,16 @@
 {
-  "version": "0.9.7",
-  "prerelease": true,
+  "version": "0.9.8",
+  "prerelease": false,
   "notes": [
-    "Use collapsible sidebar sections and rename pinned views.",
-    "Check disk space and cancel imports with built-in 7z support.",
-    "Keep add-on details and groups when reorganizing uniquely named folders within the same library.",
-    "See warnings for missing folders, duplicate names and unreadable packages."
+    "Check airport conflicts and duplicate scenery on demand in Diagnostics.",
+    "Review overlapping airports before activating scenery and manage Marketplace airports.",
+    "Keep presets and pinned views in catalog backups.",
+    "Use Dispatch in Spanish, English or French."
   ],
-  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.7",
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8",
   "download": {
-    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.7/MSFSAddonDispatch.exe",
-    "sha256": "50fdd7d57de9681efb43a105de3606dc4cde8567ef1088acb03d4c384f59e2e3",
-    "size": 233253447
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.8/MSFSAddonDispatch.exe",
+    "sha256": "23bfba33c9f2d3f8abc312ed7dff0214f62664c748a79137c9d827a2cc323b19",
+    "size": 233458459
   }
 }
