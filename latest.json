@@ -2,6 +2,7 @@
   "version": "0.9.8",
   "prerelease": false,
   "notes": [
+    "Updated build: clearer Community status, refreshed actions after deactivation and collapsible Tools.",
     "Check airport conflicts and duplicate scenery on demand in Diagnostics.",
     "Review overlapping airports before activating scenery and manage Marketplace airports.",
     "Keep presets and pinned views in catalog backups.",
@@ -10,7 +11,7 @@
   "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8",
   "download": {
     "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.8/MSFSAddonDispatch.exe",
-    "sha256": "23bfba33c9f2d3f8abc312ed7dff0214f62664c748a79137c9d827a2cc323b19",
-    "size": 233458459
+    "sha256": "ed0ac01e0dde4811c6adec87233785be1c6e808096a852c23fcdd411d4145952",
+    "size": 233462555
   }
 }
