@@ -1,17 +1,16 @@
 {
-  "version": "0.9.8",
-  "prerelease": false,
+  "version": "0.9.9",
+  "prerelease": true,
   "notes": [
-    "Updated build: clearer Community status, refreshed actions after deactivation and collapsible Tools.",
-    "Check airport conflicts and duplicate scenery on demand in Diagnostics.",
-    "Review overlapping airports before activating scenery and manage Marketplace airports.",
-    "Keep presets and pinned views in catalog backups.",
-    "Use Dispatch in Spanish, English or French."
+    "Transfer add-ons between Community and your library with SHA-256 verification.",
+    "Edit classification, tags and cover images in the redesigned Details panel.",
+    "Detect an existing MSFS Addons Linker 2024 library during setup.",
+    "Export a technical report from Diagnostics."
   ],
-  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8",
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9",
   "download": {
-    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.8/MSFSAddonDispatch.exe",
-    "sha256": "ed0ac01e0dde4811c6adec87233785be1c6e808096a852c23fcdd411d4145952",
-    "size": 233462555
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v0.9.9/MSFSAddonDispatch.exe",
+    "sha256": "7582ffaee4f21d4c3b0e0cae27d5ba32858dadbf348233dd721dde4f1ee77623",
+    "size": 233573147
   }
 }
