@@ -68,3 +68,4 @@ nav{min-height:62px;gap:12px}.logo img{width:126px;height:auto}.wiki,nav>a[href^
 footer{gap:12px;font-size:13px}footer span{width:100%}.bar h2{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){.poster img{transition:none}}
+.support{color:var(--accent)}.support:hover{text-decoration:underline}.grid{row-gap:36px}
