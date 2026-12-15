@@ -1,6 +1,6 @@
 # MSFS Addon Dispatch
 
-**[Try 0.9.9 · Pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9)** · [User guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
+**[Try 0.9.9 · Pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9)** · **[Video guide](https://lavoied.github.io/msfs-addon-dispatch-Releases/)** · [Wiki](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
 
 MSFS Addon Dispatch is a Windows add-on manager for **Microsoft Flight Simulator 2024**. Browse your collection by cover, compare packages in a list or find airstrips along your route on an offline map. Save the add-ons you fly with and open their manuals from one place.
 
@@ -83,6 +83,8 @@ Setup and the first scan do not modify or move files in your library or Communit
 To import a new archive, drag it anywhere onto the application window or click **Add new addon**. During import you can correct the category and add a new subcategory directly in the form. A category correction made during import does not override manifest detection on future scans.
 
 ## User guide
+
+[Watch the video tutorials](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos) to see area selection, library filters and cover editing in action.
 
 Visit the **[User Guide Wiki](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)** for illustrated instructions.
 
