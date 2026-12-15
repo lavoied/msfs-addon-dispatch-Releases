@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Short video guides for MSFS Addon Dispatch. Filter your collection, activate scenery by area and change cover images in Microsoft Flight Simulator 2024's add-on manager.">
+<title>MSFS Addon Dispatch · User guide</title>
+<link rel="icon" href="media/dispatch.svg">
+<link rel="stylesheet" href="guide.css">
+<script defer src="guide.js"></script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<a href="#top" class="logo"><img src="media/dispatch.svg" width="164" height="50" alt="MSFS Addon Dispatch home"></a>
+<a href="#videos">Videos</a><a href="#guide">Quick guide</a><a class="wiki" href="https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki">Wiki ↗</a>
+<button id="theme" aria-label="Switch to night mode" title="Switch to night mode">☾</button>
+<a class="download" href="https://github.com/lavoied/msfs-addon-dispatch-Releases/releases">Download ↓</a>
+</nav></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div class="eyebrow"><i></i> Microsoft Flight Simulator 2024</div>
+<h1>Get ready for<br>your next flight.</h1>
+<p>Organize your add-ons, explore scenery and choose what loads in the simulator with MSFS Addon Dispatch.</p>
+<a class="cta" href="#videos"><span class="play"></span>Watch the guides</a>
+</div></section>
+<section class="wrap videos" id="videos">
+<div class="eyebrow">Video tutorials</div>
+<h2>Dispatch in action</h2>
+<div class="grid">
+<article>
+<a href="media/map.mp4" data-clip="map"><div class="poster"><img src="media/map.webp" alt=""><span class="play"></span><time datetime="PT19S">0:19</time></div><h3>Activate scenery by area</h3></a>
+<p>Draw a rectangle on the map and control several add-ons at once.</p>
+<div hidden>Open <b>Scenery → Map</b>. Filter by subcategory, then point at your route and scroll to zoom. Choose <b>Select an area</b> and drag. The clip shows 15 add-ons being activated, then a smaller selection being deactivated. Red markers indicate inactive scenery and green markers indicate active scenery. One airport can activate a whole pack.</div>
+</article>
+<article>
+<a href="media/filters.mp4" data-clip="filters"><div class="poster"><img src="media/filters.webp" alt=""><span class="play"></span><time datetime="PT21S">0:21</time></div><h3>Narrow down your library</h3></a>
+<p>Combine categories and filters to find the scenery you need.</p>
+<div hidden>Switch from <b>Aircraft</b> to <b>Scenery</b> to see the available subcategories. Here, <b>Villes</b> is a custom name for cities. Turn on <b>Active</b> to show only enabled add-ons. Remove one filter at a time with the × beside its name, or use <b>Clear filters</b> to start over.</div>
+</article>
+<article>
+<a href="media/covers.mp4" data-clip="covers"><div class="poster"><img src="media/covers.webp" alt=""><span class="play"></span><time datetime="PT23S">0:23</time></div><h3>Choose a new cover</h3></a>
+<p>Find a better view of an airport and set it as the main thumbnail.</p>
+<div hidden>In <b>Details</b>, choose <b>Edit → Thumbnails</b>. The video uses in-app image search with a personal Serper API key. You can also paste an image from the clipboard. Add the image and select it as the primary thumbnail. Changes apply immediately, even if <b>Save</b> stays disabled.</div>
+</article>
+</div></section>
+<section id="guide"><div class="wrap guide">
+<div><div class="eyebrow">Quick guide</div><h2>From setup <br>to takeoff</h2><p>For Windows x64 · Version 0.9.9 pre-release</p><a href="https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki">Explore the full Wiki ↗</a></div>
+<div class="topics">
+<details open><summary>Set up your library</summary><p>Choose your library and MSFS 2024 Community folders. Keep them separate, with neither inside the other. You can detect an existing MSFS Addons Linker 2024 library. Run <b>Scan</b> to index subfolders without moving files.</p><p>To add a package, drop a ZIP, RAR or 7z archive into Dispatch and review its details. Use one MSFS package per archive.</p></details>
+<details><summary>Browse covers, lists and maps</summary><p>Recognize aircraft by their covers, or use <b>List</b> to compare versions, sort by size and select several rows. Give your aircraft and scenery their own subcategories. A shared tag such as “Bush flying” can tie a floatplane to your favorite airstrips.</p><p>The offline map follows your scenery filters. Switch subcategories to change which markers appear. Drag to pan, scroll to zoom and choose <b>Fit to results</b> to see the whole selection.</p></details>
+<details><summary>Pin a view or save a preset</summary><p><b>Pin this view</b> saves filters. Pin Canadian airstrips and new matches will appear automatically. Opening the view leaves activation unchanged.</p><p><b>Presets</b> save all currently active add-ons, regardless of row selection. Applying a preset activates its members and deactivates other managed add-ons. Close MSFS first.</p></details>
+<details><summary>Edit details and find manuals</summary><p>In <b>Details</b>, change the display name, classification, tags, source link or notes without rewriting the package manifest. Thumbnail changes take effect immediately.</p><p>Open <b>Documents</b> for a fresh view of PDF guides grouped by add-on. Click a manual to open it in your default Windows reader.</p></details>
+<details><summary>Check airport conflicts and Marketplace</summary><p>Run <b>Tools → Diagnostics</b> to find overlapping airports, duplicate packages and blocked links. Check the authors’ notes before disabling anything. Two packages can cover different parts of the same airport.</p><p>Close MSFS, open <b>Tools → Marketplace</b> and search by ICAO. Choose <b>Backup Content.xml</b> before changing a supported airport. Changes apply at the next simulator launch.</p></details>
+<details><summary>Move add-ons between folders</summary><p>Activation creates a link in Community. Deactivation removes the link and keeps the library files.</p><p>For a direct installation, close MSFS and open <b>Tools → Add-on transfer</b>. Move the package to your library and keep it active through a link, or move it back to Community. Dispatch checks free space and verifies copied files. Check the publisher’s instructions for external installers, licensing and updates first.</p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><span>MSFS Addon Dispatch</span><a href="https://github.com/lavoied/msfs-addon-dispatch-Releases">GitHub ↗</a><a href="https://github.com/lavoied/msfs-addon-dispatch-Releases/issues">Give feedback ↗</a></footer>
+<dialog aria-labelledby="clip-title"><div class="bar"><h2 id="clip-title"></h2><button aria-label="Close video" autofocus>×</button></div><video controls playsinline preload="none" aria-describedby="steps"></video><p id="steps"></p></dialog>
+</body></html>
