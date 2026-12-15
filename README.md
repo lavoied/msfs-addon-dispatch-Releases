@@ -1,6 +1,6 @@
 # MSFS Addon Dispatch
 
-**[Download 0.9.8 · Stable](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8)** · **[Try 0.9.9 · Pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9)** · [User guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
+**[Try 0.9.9 · Pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9)** · [User guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
 
 MSFS Addon Dispatch is a Windows add-on manager for **Microsoft Flight Simulator 2024**. Browse your collection by cover, compare packages in a list or find airstrips along your route on an offline map. Save the add-ons you fly with and open their manuals from one place.
 
