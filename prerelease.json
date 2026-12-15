@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "prerelease": true,
+  "notes": [
+    "Clean up obsolete catalog records and orphan images with a safety backup.",
+    "Relocate your library and restore matching Community junctions.",
+    "Explore disk usage and opt in to pre-release updates.",
+    "Improved English, French and Spanish translations for airport management and diagnostics."
+  ],
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v1.0.0",
+  "download": {
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v1.0.0/MSFSAddonDispatch.exe",
+    "sha256": "f14cd4e48c368c7ddb7c286ca0dbb6b11f02bb9521291f9789b77036ec9e1782",
+    "size": 233704411
+  }
+}
