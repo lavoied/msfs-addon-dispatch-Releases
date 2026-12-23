@@ -1,16 +1,15 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.0-beta.2",
   "prerelease": true,
   "notes": [
-    "Clean up obsolete catalog records and orphan images with a safety backup.",
-    "Relocate your library and restore matching Community junctions.",
-    "Explore disk usage and opt in to pre-release updates.",
-    "Improved English, French and Spanish translations for airport management and diagnostics."
+    "Manage dependencies and incompatible add-ons with Dependency Analyzer (Beta).",
+    "Improved tool panels, Documents navigation and private diagnostic logs.",
+    "Earlier 1.0.0 preview users must download this beta manually."
   ],
-  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v1.0.0",
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v1.0.0-beta.2",
   "download": {
-    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v1.0.0/MSFSAddonDispatch.exe",
-    "sha256": "f14cd4e48c368c7ddb7c286ca0dbb6b11f02bb9521291f9789b77036ec9e1782",
-    "size": 233704411
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v1.0.0-beta.2/MSFSAddonDispatch.exe",
+    "sha256": "10d8a2c2b0b2cd3a66f55b143f3c742f745015526e488213304b4e52841dc8c3",
+    "size": 233794591
   }
 }
