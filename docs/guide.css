@@ -60,7 +60,7 @@ body:has(dialog[open]){overflow:hidden}
 nav{gap:15px}.hero{background-position:60% center}.hero p{max-width:48%}.grid{gap:16px}.guide{grid-template-columns:1fr 2fr;gap:22px}h3{font-size:18px}
 }
 @media(max-width:700px){
-nav{min-height:62px;gap:12px}.logo img{width:126px;height:auto}.wiki,nav>a[href^="#"]:not(.logo){display:none}.download{padding:9px 12px;font-size:13px}
+nav{min-height:62px;gap:12px}.logo img{width:126px;height:auto}.wiki,.setup,nav>a[href^="#"]:not(.logo){display:none}.download{padding:9px 12px;font-size:13px}
 .hero{background:linear-gradient(0deg,#0b1e39 3%,#0b1e39ed 40%,transparent 74%),url(media/lake.webp) 73% top/auto 60% no-repeat,#0b1e39}
 .hero .wrap{padding:210px 0 36px}.hero p{max-width:100%;font-size:16px}.eyebrow{font-size:10px}
 .grid,.guide{grid-template-columns:1fr;gap:30px}.videos,#guide{padding:34px 0}h3{font-size:21px;margin-top:12px}
@@ -69,3 +69,5 @@ footer{gap:12px;font-size:13px}footer span{width:100%}.bar h2{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){.poster img{transition:none}}
 .support{color:var(--accent)}.support:hover{text-decoration:underline}.grid{row-gap:36px}
+
+.version-note{color:var(--sub);font-size:14px;margin:-12px 0 26px}.version-note a{text-decoration:underline}
