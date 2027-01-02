@@ -1,14 +1,15 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "prerelease": false,
   "notes": [
-    "Prevent overlapping Library and Community folders and fix drive root checks.",
-    "Improve folder warnings and add Serper setup instructions."
+    "Added duplicate detection, version comparisons and protected replacements to Add-on Transfer.",
+    "Added Save, Discard and Continue editing choices for unsaved Details changes.",
+    "Fixed untranslated card labels, empty results and deletion confirmations."
   ],
-  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v1.0.2",
+  "page": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v1.0.3",
   "download": {
-    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v1.0.2/MSFSAddonDispatch.exe",
-    "sha256": "3612398247c5b2366f8a1a3743463bcdb0c94cff34aae3d7bc62e7b400e49ebd",
-    "size": 233835636
+    "url": "https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/download/v1.0.3/MSFSAddonDispatch.exe",
+    "sha256": "04b4a42ef345aec67b21791f0a7839c88b1f0ec73de3e0f4b59e8835249ea6b1",
+    "size": 233852020
   }
 }
